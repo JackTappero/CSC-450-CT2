@@ -1,0 +1,22 @@
+#include <iostream>
+#include <string>
+
+using namespace std;
+
+int main() {
+    string str1, str2, combined;
+
+    for (int i = 0; i < 3; i++) {
+        cout << "Enter first string: ";
+        getline(cin, str1);
+
+        cout << "Enter second string: ";
+        getline(cin, str2);
+
+        combined = str1 + str2;
+
+        cout << "Combined string: " << combined << endl << endl;
+    }
+
+    return 0;
+}
